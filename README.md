@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Subhechhya 👋
 
-<!--
-**SubhechhyaSigdel/SubhechhyaSigdel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer • BSc. CSIT**
 
-Here are some ideas to get you started:
+I build **clean, minimal web experiences** and turn ideas into practical, real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Tech Stack
+
+`JavaScript` `TypeScript` `React` `Next.js`  
+`Node.js` `FastAPI` `Python`  
+`PostgreSQL` `MongoDB` `Supabase`  
+`Git` `Docker` `Vercel` `Netlify`
+
+### 🚀 Currently
+
+Building full-stack projects, learning new technologies, and improving one commit at a time.
+
+### 🌐 Find Me
+
+[Portfolio](https://subhechhyasigdel.com.np) · [LinkedIn](https://www.linkedin.com/in/subhechhya-sigdel-4281b0314/)
