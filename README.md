@@ -8,13 +8,16 @@ Currently exploring backend architecture, database design, real-time application
 
 ---
 
-## 📊 GitHub Activity & Stats
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" height="180" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SubhechhyaSigdel&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SubhechhyaSigdel\&layout=compact\&theme=github_dark\&hide_border=true)" height="180" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SubhechhyaSigdel&layout=compact&theme=github_dark&hide_border=true" height="180" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=SubhechhyaSigdel\&theme=github-dark-blue\&hide_border=true)" width="75%" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=github-dark-blue&hide_border=true" width="75%" />
+</p>
 
----
 
 ## 🐍 Contribution Graph
 
