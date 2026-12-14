@@ -1,20 +1,34 @@
-# Hey, I'm Subhechhya!
 
-**Full Stack Developer • BSc. CSIT**
+name: Generate Contribution Snake
 
-I build **clean, minimal web experiences** and turn ideas into practical, real-world applications.
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
-### Tech Stack
+permissions:
+  contents: write
 
-`JavaScript` `TypeScript` `React` `Next.js`  
-`Node.js` `FastAPI` `Python`  
-`PostgreSQL` `MongoDB` `Supabase`  
-`Git` `Docker` `Vercel` `Netlify`
+jobs:
+  generate:
+    runs-on: ubuntu-latest
 
-###  Currently
+    steps:
+      - name: Generate snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: SubhechhyaSigdel
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-Building full-stack projects, learning new technologies, and improving one commit at a time.
-
-###  Find Me
-
-[Portfolio](https://subhechhyasigdel.com.np) · [LinkedIn](https://www.linkedin.com/in/subhechhya-sigdel-4281b0314/)
+      - name: Push snake to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
