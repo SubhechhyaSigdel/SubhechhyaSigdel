@@ -26,10 +26,6 @@ Currently exploring backend architecture, database design, real-time application
   <img src="https://raw.githubusercontent.com/SubhechhyaSigdel/SubhechhyaSigdel/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SubhechhyaSigdel&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>
-
 ---
 
 ## 👨‍💻 About Me
