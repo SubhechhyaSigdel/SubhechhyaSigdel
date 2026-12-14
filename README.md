@@ -43,11 +43,15 @@ Currently exploring backend architecture, database design, real-time application
 
 ### Backend
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi](https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi](https://skillicons.dev/icons?i=nodejs,express,python,django,fastapi)" />
+\</p>
 
 ### Database & Tools
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,git,github,docker,postman,vscode,figma](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,git,github,docker,postman,vscode,figma)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,git,github,docker,postman,vscode,figma](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,git,github,docker,postman,vscode,figma)" />
+\</p>
 
 ---
 
