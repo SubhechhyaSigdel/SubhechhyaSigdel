@@ -1,7 +1,7 @@
 
-# Hey, I'm Subhechhya Sigdel 👋
+# Hey, I'm Subhechhya Sigdel
 
-### Full Stack Developer · BSc. CSIT · Nepal 🇳🇵
+### Full Stack Developer · BSc. CSIT · Nepal
 
 I enjoy building modern, responsive, and practical web applications — from thoughtful user interfaces to backend systems and APIs.
 
@@ -9,14 +9,24 @@ Currently exploring backend architecture, database design, real-time application
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SubhechhyaSigdel&layout=compact&theme=github_dark&hide_border=true" height="180" />
-</p>
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=github-dark-blue&hide_border=true" width="75%" />
-</p>
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=default&hide_border=true&count_private=true" />
+    <img src="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=default&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=tokyonight&hide_border=true" height="165" />
+  </picture>
+
+</div>
+
 
 ---
 
@@ -28,19 +38,19 @@ Currently exploring backend architecture, database design, real-time application
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 BSc. CSIT student at Tribhuvan University.
-- 💻 Interested in full-stack development and building real-world products.
-- 🌱 Currently exploring backend architecture, Django, Node.js, and system design.
-- 🔧 Experience working with real-world applications during my frontend development internship.
-- 🚀 Interested in clean architecture, REST APIs, databases, and real-time systems.
-- 🤝 Always open to interesting projects and collaboration.
+- BSc. CSIT student at Tribhuvan University.
+- Interested in full-stack development and building real-world products.
+- Currently exploring backend architecture, Django, Node.js, and system design.
+- Experience working with real-world applications during my frontend development internship.
+- Interested in clean architecture, REST APIs, databases, and real-time systems.
+- Always open to interesting projects and collaboration.
 
 ---
 
 
-## ⚡ Tech Stack
+## Tech Stack
 
 ### Frontend Development
 <p>
@@ -84,7 +94,7 @@ Currently exploring backend architecture, database design, real-time application
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
   <a href="https://subhechhyasigdel.com.np">
