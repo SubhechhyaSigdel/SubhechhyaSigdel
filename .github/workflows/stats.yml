@@ -1,0 +1,7 @@
+on: [workflow_dispatch, schedule]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: stats-organization/github-readme-stats-action@v2
