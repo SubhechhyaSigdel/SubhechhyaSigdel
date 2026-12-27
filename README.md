@@ -12,10 +12,11 @@ Currently exploring backend architecture, databases, and real-time applications 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=default&hide_border=true&count_private=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=SubhechhyaSigdel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub statistics" />
-  </picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./output/stats-light.svg" />
+  <img src="./output/stats-dark.svg" height="165" alt="GitHub statistics" />
+</picture>
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=tokyonight&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=SubhechhyaSigdel&theme=default&hide_border=true" />
